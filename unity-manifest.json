@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "game": "lifting-hero",
+  "generatedAt": "2026-07-13T06:18:35.534Z",
+  "chunkSize": 19922944,
+  "assets": {
+    "Build/lifthero.data": {
+      "kind": "data",
+      "mime": "application/octet-stream",
+      "size": 55269237,
+      "sha256": "7635b80fe3cc3ae5b8ee80489c85ef4e874b3d3c9865004d10013c0cb99df4a4",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/data-7635b80fe3cc3ae5/part-000.bin",
+          "size": 19922944,
+          "sha256": "1078fd1760eaee29efb16e78b2b99834f8ffb002bc4caf187e948352700fd4fa"
+        },
+        {
+          "path": "_unity_chunks/data-7635b80fe3cc3ae5/part-001.bin",
+          "size": 19922944,
+          "sha256": "c05169fb8201b42e5a55fc9633dbd60fe130cd44ef87f4368c8a791398e61822"
+        },
+        {
+          "path": "_unity_chunks/data-7635b80fe3cc3ae5/part-002.bin",
+          "size": 15423349,
+          "sha256": "a7c7d02b91bd1eb3a9c63693496ee6fc731a12460e18e88831187dd54c9673b9"
+        }
+      ]
+    },
+    "Build/lifthero.wasm": {
+      "kind": "wasm",
+      "mime": "application/wasm",
+      "size": 47002550,
+      "sha256": "a85121e95c4b3d1eb8844820024ade9ec1cc45bba31e46795db203fcb99f83e9",
+      "sourceCompression": "raw",
+      "chunks": [
+        {
+          "path": "_unity_chunks/wasm-a85121e95c4b3d1e/part-000.bin",
+          "size": 19922944,
+          "sha256": "20a5a14308fe4c7f1836160ae323a6ebe28cb873359c56b2bb93772160f31f96"
+        },
+        {
+          "path": "_unity_chunks/wasm-a85121e95c4b3d1e/part-001.bin",
+          "size": 19922944,
+          "sha256": "bf1f58145ccb4e5baa51fdface8390fb91a2a89bcee5e5bdf6eb5e4752c3b228"
+        },
+        {
+          "path": "_unity_chunks/wasm-a85121e95c4b3d1e/part-002.bin",
+          "size": 7156662,
+          "sha256": "f9164796f325e90ffc1110886eb33495609597aebdc310f0f249f8f86b5f6bf2"
+        }
+      ]
+    }
+  }
+}
